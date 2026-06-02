@@ -1,0 +1,281 @@
+@font-face {
+    font-family: Roboto;
+    src: url(fonty/Roboto-Regular.ttf);
+}
+
+@font-face {
+    font-family: Roboto;
+    font-weight: bold;
+    src: url(fonty/Roboto-Bold.ttf);
+}
+
+@font-face {
+    font-family: Marhey;
+    src: url(fonty/Marhey-Regular.ttf);
+}
+
+@font-face {
+    font-family: RobotoMono;
+    src: url(fonty/RobotoMono-Regular.ttf);
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    background-color: #2e86c1;
+    font-family: Roboto;
+    height: 100%;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: Marhey;
+}
+
+#skore, #skore-ai {
+    font-family: RobotoMono;
+    font-size: 100px;
+    color: #fff;
+    position: fixed;
+}
+
+#skore {
+    top: 50px;
+    left: 50px;
+}
+
+#skore-ai {
+    top: 50px;
+    right: 50px;
+}
+
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#hrat, #ukaz-skore {
+    cursor: pointer;
+    color: white;
+    font-size: 50px;
+    margin-top: 250px;
+    background-color: #27ae60;
+    padding: 10px 50px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all ease-in-out 0.5s;
+}
+
+#hrat:hover, #vyhodnotit:hover, #pokracovat:hover, #znovu:hover, #jmeno-potvrdit:hover, #ukaz-skore:hover {
+    background: #58d68d;
+    transition: all ease-in-out 0.5s;
+}
+
+.vyhodnoceni-tlacitka {
+    margin: 10px 0 0 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#znovu, #tabulka-zpet {
+    cursor: pointer;
+    color: white;
+    font-size: 50px;
+    background-color: #e67e22;
+    padding: 10px 50px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all ease-in-out 0.5s;
+}
+
+#pokracovat, #jmeno-potvrdit {
+    cursor: pointer;
+    color: white;
+    font-size: 50px;
+    background-color: #27ae60;
+    padding: 10px 50px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all ease-in-out 0.5s;
+}
+
+#vyhodnotit {
+    display: none;
+    cursor: pointer;
+    color: white;
+    font-size: 50px;
+    background-color: #27ae60;
+    padding: 10px 50px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all ease-in-out 0.5s;
+}
+
+#vyber, #zacatek, #jmeno, #hra, #vyhodnoceni {
+    height: 100%;
+    width: 100%;
+    display: table;
+}
+
+#skore-tab {
+    flex-direction: column;
+    align-items: center;
+}
+
+#vyber, #hra, #vyhodnoceni, #skore-celek, #jmeno, #skore-tab{
+    display: none;
+}
+
+.stred {
+    height: 100%;
+    display: table-cell;
+    vertical-align: middle;
+}
+
+.nadpis {
+    position: absolute;
+    font-size: 100px;
+    top: 20%;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    color: #fff;
+    /*animation: puls ease-in-out 2s infinite;*/
+    overflow: hidden;
+}
+
+@keyframes puls {
+    0% {
+        transform: scale(1) translateX(-50%);
+    }
+    50% {
+        transform: scale(1.1) translateX(-50%);
+
+    }
+    100% {
+        transform: scale(1) translateX(-50%);
+    }
+}
+
+p {
+    text-align: center;
+    font-size: 50px;
+    padding: 0 0 10px 0;
+}
+
+.napis-vs {
+    font-size: 50px;
+    text-transform: lowercase;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    text-transform: capitalize;
+    color: #fff;
+}
+
+.flex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.predmety, .predmet-vs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.predmet {
+    cursor: pointer;
+    padding: 5px 30px;
+    border: 4px solid black;
+    border-radius: 10px;
+    transition: all ease-in 0.3s;
+}
+
+.losovane-predmety {
+    font-size: 150px;
+}
+
+#ai-predmet::after {
+    content: attr(animace);
+}
+
+#kamen {
+    background-color: #85929e;
+}
+
+#papir {
+    background-color: #27ae60;
+}
+
+#nuzky {
+    background-color: #f42c2c;
+}
+
+#kamen:hover, #nuzky:hover, #papir:hover {
+    transform: scale(1.05) rotate(5deg);
+    transition: all ease-in 0.3s;
+}
+
+#vyhodnoceni-hlasky {
+    color: #fff;
+    font-weight: bold;
+    font-size: 50px;
+}
+
+#vyhodnoceni-ikonka {
+    font-size: 150px;
+    margin: 30px 0 30px 0;
+}
+
+.fa-square-check {
+    color: #27ae60;
+}
+
+.fa-square-xmark {
+    color: #f42c2c;
+}
+
+.fa-square-minus {
+    color: #e67e22;
+}
+
+#jmenoIn {
+    outline: none;
+    border: none;
+    border-radius: 20px;
+    padding: 8px;
+    font-size: 26px;
+}
+
+#jmenoIn:focus {
+    background: #f4f6f6;
+    border: 3px #27ae60 solid;
+}
+
+#skore-tabulka {
+    color: white;
+    font-size: 50px;
+    margin: 0 0 20px 0;
+}
+
+table, th, td {
+  border: 1px solid #fff;
+  border-collapse: collapse;
+  padding: 10px;
+}

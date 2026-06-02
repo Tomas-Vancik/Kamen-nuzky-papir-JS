@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kámen, nůžky, papír,</title>
+    <script src="https://kit.fontawesome.com/0661eb526e.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="skore-celek">
+        <span id="skore">0</span>
+        <span id="skore-ai">0</span>        
+    </div>
+    <div id="zacatek">
+        <h1 class="nadpis">Vítejte ve hře kámen nůžky papír!</h1>
+        <div class="stred">
+            <div class="content">
+                <p id="hrat">Hrát</p>
+                <p id="ukaz-skore">Ukázat skóre</p>
+            </div>
+        </div>
+    </div>
+    <div id="skore-tab">
+        <h1 style="font-size: 100px;color: #fff;">Tabulka skóre</h1>
+        <div>
+            <table id="skore-tabulka">
+                <tr>
+                    <th>Jmeno</th>
+                    <th>Skore</th>
+                </tr>
+            </table>
+        </div>
+        <p id="tabulka-zpet">Zpět</p>
+    </div>
+    <div id="jmeno">
+        <h1 class="nadpis">Zadej svoje jmeno:</h1>
+        <div class="stred">
+            <div class="flex" style="gap: 20px;">
+                <input type="text" id="jmenoIn" minlength="3">
+                <p id="jmeno-potvrdit">Potvrdit</p>
+            </div>
+        </div>
+    </div>
+    <div id="vyber">
+        <h1 class="nadpis">Vyberte předmět:</h1>
+        <div class="stred">
+            <div class="predmety">
+                <div id="kamen" class="predmet">
+                    <p>🌑</p>
+                    <h2>kámen</h2>
+                </div>
+                <div id="nuzky" class="predmet">
+                    <p>✂️</p>
+                    <h2>nůžky</h2>
+                </div>
+                <div id="papir" class="predmet">
+                    <p>📄</p>
+                    <h2>papír</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="hra">
+        <h1 class="nadpis">Losuje se:</h1>
+        <div class="stred">
+            <div class="flex">
+                <div class="predmet-vs">
+                    <h1 id="vybrany-predmet" class="losovane-predmety"></h1>
+                    <h2 class="napis-vs">vs</h2>
+                    <h1 id="ai-predmet" class="losovane-predmety"></h1>
+                </div>
+                <p id="vyhodnotit">Vyhodnotit</p>
+            </div>
+        </div>
+    </div>
+    <div id="vyhodnoceni">
+        <h1 class="nadpis" id="vyhodnoceni-nadpis"></h1>
+        <div class="stred">
+            <div class="flex">
+                <i id="vyhodnoceni-ikonka"></i>
+                <p id="vyhodnoceni-hlasky"></p>
+                <div class="vyhodnoceni-tlacitka">
+                    <p id="pokracovat">Pokračovat</p>
+                    <p id="znovu">Hrát znovu</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
